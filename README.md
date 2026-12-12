@@ -2,7 +2,7 @@
 
 This repository hosts the public Privacy Policy page of **AURA Institute & Technology**, Chennai. It is linked from our Facebook and Instagram lead forms.
 
-**Live page:** `https://<your-github-username>.github.io/<repository-name>/`
+**Live page:** `[/https://github.com/hashimmunawar3-jpg/Aura_PrivacyPolicy/]`
 
 ## About
 
